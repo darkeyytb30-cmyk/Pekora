@@ -1,2 +1,0 @@
-Archive locale de Pekora.zip
-Ouvrez index.html avec un navigateur. Certaines fonctions nécessitent encore le serveur d'origine et ne fonctionneront pas hors ligne.
